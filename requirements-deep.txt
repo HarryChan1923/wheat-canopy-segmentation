@@ -1,0 +1,5 @@
+-r requirements.txt
+torch
+torchvision
+albumentations==1.4.24
+segmentation-models-pytorch==0.5.0
